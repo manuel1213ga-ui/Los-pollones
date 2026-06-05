@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>LOGIN</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex justify-center items-center h-screen">
+
+<form method="POST" action="/checklogin" class="bg-white p-10 rounded-3xl shadow-2xl w-96">
+
+    <h1 class="text-4xl font-black text-center mb-8">
+        🔒 ADMIN
+    </h1>
+
+    {% if error %}
+        <p class="bg-red-100 text-red-600 p-3 rounded-xl mb-4 text-center">
+            {{ error }}
+        </p>
+    {% endif %}
+
+    <input 
+        name="usuario" 
+        placeholder="Usuario" 
+        required
+        class="border w-full p-4 rounded-2xl mb-4">
+
+    <input 
+        name="password" 
+        type="password" 
+        placeholder="Contraseña" 
+        required
+        class="border w-full p-4 rounded-2xl mb-4">
+
+    <button 
+        type="submit"
+        class="bg-blue-500 text-white w-full p-4 rounded-2xl font-black hover:bg-blue-600 transition">
+        Ingresar
+    </button>
+
+</form>
+
+</body>
+</html>

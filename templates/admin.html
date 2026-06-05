@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 p-6">
+
+<!-- 👇 AQUÍ ESTÁ EL BOTÓN PARA SALIR Y QUE TE VUELVA A PEDIR CLAVE 👇 -->
+<div class="flex justify-between items-center mb-6">
+    <h1 class="text-4xl font-black">Panel Admin</h1>
+    <a href="/logout" class="bg-red-600 text-white px-5 py-3 rounded-xl hover:bg-red-700 transition">
+        🚪 Salir
+    </a>
+</div>
+
+<form action="/agregar" method="POST" class="bg-white p-6 rounded-2xl shadow-xl mb-10">
+
+<input name="raza" placeholder="Raza" required class="border w-full p-3 rounded-xl mb-3">
+
+<input name="precio" type="number" placeholder="Precio" required class="border w-full p-3 rounded-xl mb-3">
+
+<input name="stock" type="number" placeholder="Stock" required class="border w-full p-3 rounded-xl mb-3">
+
+<input name="color" placeholder="Color" required class="border w-full p-3 rounded-xl mb-3">
+
+<input name="imagen" placeholder="URL Imagen" required class="border w-full p-3 rounded-xl mb-3">
+
+<textarea name="descripcion" placeholder="Descripción" class="border w-full p-3 rounded-xl mb-3"></textarea>
+
+<button class="bg-green-600 text-white px-5 py-3 rounded-xl">
+Agregar Producto
+</button>
+
+</form>
+
+<h2 class="text-3xl font-black mb-5">
+Inventario
+</h2>
+
+<div class="grid md:grid-cols-3 gap-6">
+
+{% for p in inventario %}
+
+<div class="bg-white rounded-2xl overflow-hidden shadow-xl p-4">
+
+<img src="{{ p.imagen }}" class="w-full h-80 object-cover rounded-xl">
+
+<h2 class="text-2xl font-black mt-3">
+{{ p.raza }}
+</h2>
+
+<p>
+Precio: ${{ p.precio }}
+</p>
+
+<p>
+Stock: {{ p.stock }}
+</p>
+
+<p>
+Color: {{ p.color }}
+</p>
+
+<div class="flex gap-3 mt-4">
+
+<a href="/editar/{{ p.id }}" class="bg-yellow-400 px-4 py-2 rounded-xl">
+Editar
+</a>
+
+<a href="/eliminar/{{ p.id }}" class="bg-red-500 text-white px-4 py-2 rounded-xl">
+Eliminar
+</a>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+<h2 class="text-3xl font-black mt-12 mb-6">
+Pedidos
+</h2>
+
+{% for pedido in pedidos %}
+
+<div class="bg-white p-5 rounded-3xl shadow-xl mt-5">
+
+<h2 class="text-2xl font-black text-red-600">
+📦 Pedido #{{ loop.index }}
+</h2>
+
+<div class="bg-white p-6 rounded-2xl shadow-xl mb-6">
+
+<p><b>Nombre:</b> {{ pedido.nombre }}</p>
+<p><b>Apellido:</b> {{ pedido.apellido }}</p>
+<p><b>Teléfono:</b> {{ pedido.telefono }}</p>
+<p><b>Correo:</b> {{ pedido.correo }}</p>
+<p><b>Dirección:</b> {{ pedido.direccion }}</p>
+<p><b>Ciudad:</b> {{ pedido.ciudad }}</p>
+<p><b>Colonia:</b> {{ pedido.colonia }}</p>
+<p><b>Número:</b> {{ pedido.numeroCasa }}</p>
+<p><b>Fecha:</b> {{ pedido.fecha }}</p>
+
+<a
+href="/eliminar-pedido/{{ loop.index0 }}"
+class="bg-red-600 text-white px-5 py-3 rounded-2xl inline-block mt-4 font-black"
+>
+🗑 Eliminar Pedido
+</a>
+
+<h3 class="text-xl font-black mt-4">
+Productos:
+</h3>
+
+{% for producto in pedido.productos %}
+
+<div class="bg-gray-100 p-3 rounded-xl mt-2">
+
+<p>
+{{ producto.nombre }}
+</p>
+
+<p>
+Cantidad: {{ producto.cantidad }}
+</p>
+<p>
+Color: {{ producto.color }}
+</p>
+<p>
+Precio: ${{ producto.precio }}
+</p>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</div>
+
+{% endfor %}
+
+</body>
+</html>

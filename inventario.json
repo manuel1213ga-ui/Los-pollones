@@ -1,0 +1,326 @@
+[
+    {
+        "id": 1,
+        "raza": "Sedosa (1 año ambas)",
+        "precio": 2500,
+        "stock": 6,
+        "color": "blancas",
+        "imagen": "https://i.postimg.cc/43cvdHcV/sedosa.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Sedosa del Japón es una raza dócil, con fuerte instinto maternal, piel negra, cinco dedos por pata y plumaje suave. Aunque resisten bien el frío, son muy sensibles a la humedad, por lo que requieren refugios siempre secos y sombra durante el calor. Los gallos pesan entre 1 kg y 1,3 kg, mientras que las gallinas pesan entre 0,8 kg y 1,1 kg; ambos alcanzan una altura cercana a los 30 cm y no pueden volar."
+    },
+    {
+        "id": 2,
+        "raza": "Sedosa (1 año ambas)",
+        "precio": 2600,
+        "stock": 7,
+        "color": "cafes",
+        "imagen": "https://i.postimg.cc/vZLJpj4R/sedosas-cafe.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Sedosa del Japón es una raza dócil, con fuerte instinto maternal, piel negra, cinco dedos por pata y plumaje suave. Aunque resisten bien el frío, son muy sensibles a la humedad, por lo que requieren refugios siempre secos y sombra durante el calor. Los gallos pesan entre 1 kg y 1,3 kg, mientras que las gallinas pesan entre 0,8 kg y 1,1 kg; ambos alcanzan una altura cercana a los 30 cm y no pueden volar."
+    },
+    {
+        "id": 3,
+        "raza": "Sedosa (1 año y 2 meses ambas)",
+        "precio": 2300,
+        "stock": 8,
+        "color": "grises",
+        "imagen": "https://i.postimg.cc/7Psp40P5/sedosas-gris.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Sedosa del Japón es una raza dócil, con fuerte instinto maternal, piel negra, cinco dedos por pata y plumaje suave. Aunque resisten bien el frío, son muy sensibles a la humedad, por lo que requieren refugios siempre secos y sombra durante el calor. Los gallos pesan entre 1 kg y 1,3 kg, mientras que las gallinas pesan entre 0,8 kg y 1,1 kg; ambos alcanzan una altura cercana a los 30 cm y no pueden volar."
+    },
+    {
+        "id": 4,
+        "raza": "Polaca (11 meses ambas)",
+        "precio": 2500,
+        "stock": 6,
+        "color": "cafes",
+        "imagen": "https://i.postimg.cc/zD70YP8L/polaca-cafes.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Polaca es una raza activa y curiosa, conocida por su gran cresta de plumas, la cual limita su visión y requiere protección contra la humedad. Necesitan un entorno tranquilo, seco y libre de corrientes de aire. Los gallos pesan entre 2 kg y 2,5 kg y las gallinas entre 1,5 kg y 2 kg; ambos alcanzan una altura aproximada de 40 a 45 cm."
+    },
+    {
+        "id": 5,
+        "raza": "Polaca (9 meses ambas)",
+        "precio": 2800,
+        "stock": 3,
+        "color": "gris",
+        "imagen": "https://i.postimg.cc/MTNRzRPC/polaca-gris.png",
+        "descripcion": "🗒️informacion: La gallina Polaca es una raza activa y curiosa, conocida por su gran cresta de plumas, la cual limita su visión y requiere protección contra la humedad. Necesitan un entorno tranquilo, seco y libre de corrientes de aire. Los gallos pesan entre 2 kg y 2,5 kg y las gallinas entre 1,5 kg y 2 kg; ambos alcanzan una altura aproximada de 40 a 45 cm."
+    },
+    {
+        "id": 6,
+        "raza": "Cochin (1 año ambas)",
+        "precio": 2000,
+        "stock": 5,
+        "color": "coloradas",
+        "imagen": "https://i.postimg.cc/LX2tWQBC/cochin.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Cochin es una raza de gran tamaño, muy dócil y tranquila, caracterizada por su abundante plumaje que cubre incluso sus patas. Requieren un entorno muy seco y limpio para evitar que su plumaje se ensucie, además de perchas bajas debido a su escasa movilidad. Los gallos pesan entre 4,5 kg y 5 kg y las gallinas entre 3,5 kg y 4 kg."
+    },
+    {
+        "id": 7,
+        "raza": "Cochin (1 año ambos)",
+        "precio": 2500,
+        "stock": 2,
+        "color": "blancos",
+        "imagen": "https://i.postimg.cc/wTm1hcDt/cochinchina-blanca.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Cochin es una raza de gran tamaño, muy dócil y tranquila, caracterizada por su abundante plumaje que cubre incluso sus patas. Requieren un entorno muy seco y limpio para evitar que su plumaje se ensucie, además de perchas bajas debido a su escasa movilidad. Los gallos pesan entre 4,5 kg y 5 kg y las gallinas entre 3,5 kg y 4 kg."
+    },
+    {
+        "id": 8,
+        "raza": "Cochi (11 meses ambas)",
+        "precio": 2200,
+        "stock": 6,
+        "color": "grises",
+        "imagen": "https://i.postimg.cc/CKQZGvr8/cochin-pintas.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Cochin es una raza de gran tamaño, muy dócil y tranquila, caracterizada por su abundante plumaje que cubre incluso sus patas. Requieren un entorno muy seco y limpio para evitar que su plumaje se ensucie, además de perchas bajas debido a su escasa movilidad. Los gallos pesan entre 4,5 kg y 5 kg y las gallinas entre 3,5 kg y 4 kg."
+    },
+    {
+        "id": 9,
+        "raza": "Cochi (1 año 7 meses ambas)",
+        "precio": 2800,
+        "stock": 2,
+        "color": "negras",
+        "imagen": "https://i.postimg.cc/Wb5sqdH8/Cochinchina-negra-1.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Cochin es una raza de gran tamaño, muy dócil y tranquila, caracterizada por su abundante plumaje que cubre incluso sus patas. Requieren un entorno muy seco y limpio para evitar que su plumaje se ensucie, además de perchas bajas debido a su escasa movilidad. Los gallos pesan entre 4,5 kg y 5 kg y las gallinas entre 3,5 kg y 4 kg."
+    },
+    {
+        "id": 10,
+        "raza": "Orloff (11 meses ambas)",
+        "precio": 3000,
+        "stock": 4,
+        "color": "coloradas con blanco",
+        "imagen": "https://i.postimg.cc/5ytkh2qr/orloff.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Orloff es una raza vigorosa y resistente, destacada por su aspecto único con plumaje denso en la cabeza y cuello, lo que le confiere gran tolerancia al frío. Necesitan un entorno amplio y bien ventilado, manteniendo siempre condiciones de higiene óptimas. Los gallos pesan entre 3 kg y 3,5 kg y las gallinas entre 2,2 kg y 2,6 kg; ambos se distinguen por su porte erguido y activo, alcanzando una altura aproximada de 50 a 55 cm."
+    },
+    {
+        "id": 11,
+        "raza": "Orloff (1 año ambas)",
+        "precio": 2899,
+        "stock": 5,
+        "color": "abadas",
+        "imagen": "https://i.postimg.cc/pLv1vCZ0/orloff-abadas.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Orloff es una raza vigorosa y resistente, destacada por su aspecto único con plumaje denso en la cabeza y cuello, lo que le confiere gran tolerancia al frío. Necesitan un entorno amplio y bien ventilado, manteniendo siempre condiciones de higiene óptimas. Los gallos pesan entre 3 kg y 3,5 kg y las gallinas entre 2,2 kg y 2,6 kg; ambos se distinguen por su porte erguido y activo, alcanzando una altura aproximada de 50 a 55 cm."
+    },
+    {
+        "id": 12,
+        "raza": "Orloff (1 año y 2 meses ambas)",
+        "precio": 3200,
+        "stock": 2,
+        "color": "cafes con blanco",
+        "imagen": "https://i.postimg.cc/C1vVBtv0/Orloff-cafes.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Orloff es una raza vigorosa y resistente, destacada por su aspecto único con plumaje denso en la cabeza y cuello, lo que le confiere gran tolerancia al frío. Necesitan un entorno amplio y bien ventilado, manteniendo siempre condiciones de higiene óptimas. Los gallos pesan entre 3 kg y 3,5 kg y las gallinas entre 2,2 kg y 2,6 kg; ambos se distinguen por su porte erguido y activo, alcanzando una altura aproximada de 50 a 55 cm."
+    },
+    {
+        "id": 13,
+        "raza": "Houdan (1 año ambas)",
+        "precio": 2500,
+        "stock": 3,
+        "color": "negras con blanco",
+        "imagen": "https://i.postimg.cc/WzgzGTxs/houdan.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Houdan es una raza francesa distinguida por su cresta en forma de mariposa y su peculiar barba y patillas. Son aves activas, productivas y de temperamento amable. Necesitan un entorno seco y protegido de la humedad para evitar que sus plumas faciales se ensucien, así como un espacio limpio para mantener su plumaje en buen estado. Los gallos pesan entre 2,5 kg y 3 kg y las gallinas entre 2 kg y 2,5 kg; ambos alcanzan una altura aproximada de 40 a 45 cm."
+    },
+    {
+        "id": 14,
+        "raza": "Langshan (1 año y 2 meses ambos)",
+        "precio": 2999,
+        "stock": 2,
+        "color": "negras",
+        "imagen": "https://i.postimg.cc/9FrFrDk1/langshan.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Langshan es una raza elegante, conocida por su cuerpo alto, porte erguido y su plumaje brillante y compacto. Son aves tranquilas, excelentes forrajeadoras y con una notable capacidad para adaptarse a diferentes entornos. Necesitan espacios amplios y limpios, idealmente con terreno seco para mantener su porte impecable. Los gallos pesan entre 3,5 kg y 4 kg y las gallinas entre 2,8 kg y 3,2 kg; ambos alcanzan una altura aproximada de 55 a 60 cm."
+    },
+    {
+        "id": 15,
+        "raza": "Malina (1 año 5 meses ambas)",
+        "precio": 2000,
+        "stock": 7,
+        "color": "abadas",
+        "imagen": "https://i.postimg.cc/KjnXMynn/Malina.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Malina es una raza robusta, reconocida por su cuerpo ancho, porte elegante y su plumaje con un patrón de barras distintivo. Son aves de carácter tranquilo, rústicas y muy apreciadas por su calidad. Necesitan un entorno amplio, limpio y protegido de la humedad para mantener su plumaje en condiciones óptimas. Los gallos pesan entre 3,5 kg y 4 kg y las gallinas entre 2,5 kg y 3 kg; ambos alcanzan una altura aproximada de 50 a 55 cm."
+    },
+    {
+        "id": 16,
+        "raza": "Menorca (1 año 4 meses ambas)",
+        "precio": 2500,
+        "stock": 4,
+        "color": "negras",
+        "imagen": "https://i.postimg.cc/Hn32KZm8/menorca.jpg",
+        "descripcion": "🗒️INFORMACION: La gallina Menorca es una raza ágil, elegante y de porte vivaz, conocida por sus grandes orejillas blancas y su plumaje negro intenso y brillante. Son aves activas, excelentes voladoras y muy resistentes, aunque prefieren climas templados. Necesitan un entorno espacioso, seco y bien ventilado para mantener su plumaje lustroso. Los gallos pesan entre 2,5 kg y 3 kg y las gallinas entre 2 kg y 2,5 kg, ambos alcanzan una altura aproximada de 45 a 50 cm."
+    },
+    {
+        "id": 17,
+        "raza": "Naine du mans (11 meses ambas)",
+        "precio": 1000,
+        "stock": 8,
+        "color": "coloradas",
+        "imagen": "https://i.postimg.cc/gcRrDXsR/naine-du-mans.jpg",
+        "descripcion": "🗒️INFORMACION: una raza pequeña, compacta y de porte elegante y tranquila, originaria de Francia, reconocida por su cabeza pequeña con cresta sencilla y patas cortas. Son aves activas pero menos voladoras, muy rústicas y resistentes al frío, adaptándose bien a climas templados y frescos. Se desarrollan bien en espacios reducidos, secos y protegidos de la humedad, condiciones necesarias para conservar su salud. Los gallos pesan entre 0,9 kg y 1,1 kg y las gallinas entre 0,8 kg y 1 kg; ambos miden aproximadamente 25 a 30 cm de altura.\r\n"
+    },
+    {
+        "id": 18,
+        "raza": "Naine du mans (1 año ambas)",
+        "precio": 1500,
+        "stock": 5,
+        "color": "negro con gris",
+        "imagen": "https://i.postimg.cc/zvn6xbJZ/naine-du-mans-giras.jpg",
+        "descripcion": "🗒️INFORMACION: raza pequeña, compacta y de porte elegante y tranquila, originaria de Francia, reconocida por su cabeza pequeña con cresta sencilla y patas cortas. Son aves activas pero menos voladoras, muy rústicas y resistentes al frío, adaptándose bien a climas templados y frescos. Se desarrollan bien en espacios reducidos, secos y protegidos de la humedad, condiciones necesarias para conservar su salud. Los gallos pesan entre 0,9 kg y 1,1 kg y las gallinas entre 0,8 kg y 1 kg; ambos miden aproximadamente 25 a 30 cm de altura.\r\n"
+    },
+    {
+        "id": 19,
+        "raza": "New hampshire (gallo 1 año y gallina 11 meses)",
+        "precio": 1200,
+        "stock": 7,
+        "color": "cafes",
+        "imagen": "https://i.postimg.cc/tCYJrWw7/New-Hampshire.jpg",
+        "descripcion": "🗒️INFORMACION:  raza de tamaño mediano-grande, cuerpo robusto, ancho y profundo, de porte erguido y enérgico, con cabeza mediana, cresta sencilla bien definida y patas fuertes de longitud media. Son aves activas, rústicas y muy resistentes al frío, se adaptan bien a climas templados y frescos, soportando también zonas cálidas si tienen sombra. Prefieren espacios amplios, secos y ventilados; son buenas caminadoras y se desarrollan mejor con libertad. Los gallos pesan entre 3 kg y 3,5 kg y las gallinas entre 2,2 kg y 2,8 kg; su altura oscila entre 40 y 45 cm."
+    },
+    {
+        "id": 20,
+        "raza": "Pavlovskaya (1 año 7 meses ambas)",
+        "precio": 2500,
+        "stock": 5,
+        "color": "pintas",
+        "imagen": "https://i.postimg.cc/gJtdRBYj/pavlovskaya.jpg",
+        "descripcion": "🗒️INFORMACION: raza de tamaño mediano, cuerpo compacto y porte elegante y orgulloso, originaria de Rusia, reconocida por su cabeza redondeada con penacho de plumas distintivo, cresta pequeña, patas cortas y emplumadas, y cola abundante y erguida. Son aves tranquilas, dóciles y muy rústicas, con una resistencia excepcional al frío extremo, adaptándose también bien a climas templados; requieren espacios secos, protegidos de humedad y con libertad para moverse, condiciones clave para su salud y conservación de su plumaje. Los gallos pesan entre 1,6 kg y 2,2 kg y las gallinas entre 1,3 kg y 1,8 kg; su altura oscila entre 35 y 40 cm.\r\n"
+    },
+    {
+        "id": 21,
+        "raza": "Pavlovskaya (1 año ambas)",
+        "precio": 2700,
+        "stock": 4,
+        "color": "cafes",
+        "imagen": "https://i.postimg.cc/sDdfJqYb/pavlovskaya-cafes.jpg",
+        "descripcion": "🗒️INFORMACION: raza de tamaño mediano, cuerpo compacto y porte elegante y orgulloso, originaria de Rusia, reconocida por su cabeza redondeada con penacho de plumas distintivo, cresta pequeña, patas cortas y emplumadas, y cola abundante y erguida. Son aves tranquilas, dóciles y muy rústicas, con una resistencia excepcional al frío extremo, adaptándose también bien a climas templados; requieren espacios secos, protegidos de humedad y con libertad para moverse, condiciones clave para su salud y conservación de su plumaje. Los gallos pesan entre 1,6 kg y 2,2 kg y las gallinas entre 1,3 kg y 1,8 kg; su altura oscila entre 35 y 40 cm."
+    },
+    {
+        "id": 22,
+        "raza": "Redcap (10 meses ambas)",
+        "precio": 1700,
+        "stock": 9,
+        "color": "coloradas",
+        "imagen": "https://i.postimg.cc/d38YXQ21/redcap.jpg",
+        "descripcion": " 🗒️INFORMACION: raza de tamaño mediano, cuerpo robusto y elegante, de porte erguido y vivaz, originaria de Inglaterra, destacada por su enorme cresta de forma de rosa, cabeza proporcionada y patas fuertes de longitud media. Son aves muy activas, excelentes buscadoras de alimento, ágiles y buenas voladoras; muy rústicas y resistentes al frío, se adaptan bien a climas templados, aunque sufren con calor extremo. Necesitan espacios amplios, secos y ventilados; no toleran bien el encierro prolongado. Los gallos pesan entre 2,5 kg y 3 kg y las gallinas entre 2 kg y 2,5 kg; su altura es de 40 a 45 cm."
+    },
+    {
+        "id": 23,
+        "raza": "Sussex (1 año ambas)",
+        "precio": 2000,
+        "stock": 9,
+        "color": "blancas",
+        "imagen": "https://i.postimg.cc/PxFPj9q3/sussex.jpg",
+        "descripcion": "🗒️INFORMACION: raza de tamaño grande, cuerpo robusto y alargado de forma rectangular, de porte tranquilo y firme, originaria de Inglaterra, reconocida por su espalda ancha y larga, pecho profundo, cresta sencilla de tamaño medio y patas cortas y fuertes. Son aves dóciles, sociables y muy rústicas, se adaptan a todo tipo de climas, resisten muy bien el frío y la humedad, y toleran bien el calor si tienen sombra; se desarrollan mejor en espacios amplios, secos y ventilados. Los gallos pesan entre 3 kg y 4 kg y las gallinas entre 2,5 kg y 3 kg; su altura oscila entre 40 y 45 cm."
+    },
+    {
+        "id": 24,
+        "raza": "Sussex (gallo 1 año gallina 11 meses)",
+        "precio": 2200,
+        "stock": 4,
+        "color": "pintas",
+        "imagen": "https://i.postimg.cc/NFq5NVfC/sussex-pintas.jpg",
+        "descripcion": "🗒️INFORMACION:  raza de tamaño grande, cuerpo robusto y alargado de forma rectangular, de porte tranquilo y firme, originaria de Inglaterra, reconocida por su espalda ancha y larga, pecho profundo, cresta sencilla de tamaño medio y patas cortas y fuertes. Son aves dóciles, sociables y muy rústicas, se adaptan a todo tipo de climas, resisten muy bien el frío y la humedad, y toleran bien el calor si tienen sombra; se desarrollan mejor en espacios amplios, secos y ventilados. Los gallos pesan entre 3 kg y 4 kg y las gallinas entre 2,5 kg y 3 kg; su altura oscila entre 40 y 45 cm."
+    },
+    {
+        "id": 25,
+        "raza": "Welsumer (1 año ambas)",
+        "precio": 1600,
+        "stock": 6,
+        "color": "coloradas",
+        "imagen": "https://i.postimg.cc/PJj5bw2Q/welsumer.jpg",
+        "descripcion": "🗒️INFORMACION: una raza de tamaño mediano, cuerpo compacto y alargado, de porte erguido y activo, originaria de los Países Bajos, reconocida por su cresta sencilla de tamaño medio, cabeza bien proporcionada y patas fuertes y de longitud media. Son aves muy despiertas, excelentes buscadoras de alimento, ágiles y de vuelo moderado; muy rústicas y resistentes al frío, se adaptan bien a climas templados y frescos, aunque necesitan sombra en épocas de mucho calor. Se desarrollan mejor en espacios amplios, secos y ventilados, y toleran bien el encierro siempre que tengan sitio para moverse. Los gallos pesan entre 2,75 kg y 3,25 kg y las gallinas entre 2,0 kg y 2,5 kg; su altura oscila entre 40 y 45 cm."
+    },
+    {
+        "id": 26,
+        "raza": "Welsumer (2 años ambas)",
+        "precio": 1200,
+        "stock": 9,
+        "color": "negro con blanco",
+        "imagen": "https://i.postimg.cc/qRXTTZx8/wyandotte-negra.jpg",
+        "descripcion": "🗒️INFORMACION: una raza de tamaño mediano, cuerpo compacto y alargado, de porte erguido y activo, originaria de los Países Bajos, reconocida por su cresta sencilla de tamaño medio, cabeza bien proporcionada y patas fuertes y de longitud media. Son aves muy despiertas, excelentes buscadoras de alimento, ágiles y de vuelo moderado; muy rústicas y resistentes al frío, se adaptan bien a climas templados y frescos, aunque necesitan sombra en épocas de mucho calor. Se desarrollan mejor en espacios amplios, secos y ventilados, y toleran bien el encierro siempre que tengan sitio para moverse. Los gallos pesan entre 2,75 kg y 3,25 kg y las gallinas entre 2,0 kg y 2,5 kg; su altura oscila entre 40 y 45 cm."
+    },
+    {
+        "id": 27,
+        "raza": "Wyandotte (1 año ambas)",
+        "precio": 1300,
+        "stock": 6,
+        "color": "cafes",
+        "imagen": "https://i.postimg.cc/jjyVHkmC/wyandotte.jpg",
+        "descripcion": "🗒️INFORMACION: una raza de tamaño mediano a grande, cuerpo compacto, redondeado y de forma característica, de porte erguido y elegante, originaria de Estados Unidos, reconocida por su cresta en forma de rosa, cabeza equilibrada y patas fuertes, de longitud media. Son aves tranquilas, dóciles y sociables, activas pero no muy voladoras; extremadamente rústicas y muy resistentes al frío, se adaptan bien a climas variados, aunque prefieren lugares frescos y necesitan sombra en épocas de calor intenso. Se desarrollan muy bien tanto en libertad como en espacios amplios, secos y ventilados, y toleran bien el encierro si disponen de sitio suficiente. Los gallos pesan entre 3,2 kg y 3,9 kg y las gallinas entre 2,5 kg y 3 kg; su altura oscila entre 40 y 48 cm."
+    },
+    {
+        "id": 28,
+        "raza": "Wyandotte (1 año ambas)",
+        "precio": 1700,
+        "stock": 6,
+        "color": "pintas",
+        "imagen": "https://i.postimg.cc/ydfLcm1g/wyandotte-pintas.jpg",
+        "descripcion": "🗒️INFORMACION: una raza de tamaño mediano a grande, cuerpo compacto, redondeado y de forma característica, de porte erguido y elegante, originaria de Estados Unidos, reconocida por su cresta en forma de rosa, cabeza equilibrada y patas fuertes, de longitud media. Son aves tranquilas, dóciles y sociables, activas pero no muy voladoras; extremadamente rústicas y muy resistentes al frío, se adaptan bien a climas variados, aunque prefieren lugares frescos y necesitan sombra en épocas de calor intenso. Se desarrollan muy bien tanto en libertad como en espacios amplios, secos y ventilados, y toleran bien el encierro si disponen de sitio suficiente. Los gallos pesan entre 3,2 kg y 3,9 kg y las gallinas entre 2,5 kg y 3 kg; su altura oscila entre 40 y 48 cm."
+    },
+    {
+        "id": 29,
+        "raza": "Wyandotte (1 año 4 meses ambas)",
+        "precio": 1900,
+        "stock": 4,
+        "color": "negras",
+        "imagen": "https://i.postimg.cc/NGSWnttq/wyandotte-negras.jpg",
+        "descripcion": "🗒️INFORMACION:  raza de tamaño mediano a grande, cuerpo compacto, redondeado y de forma característica, de porte erguido y elegante, originaria de Estados Unidos, reconocida por su cresta en forma de rosa, cabeza equilibrada y patas fuertes, de longitud media. Son aves tranquilas, dóciles y sociables, activas pero no muy voladoras; extremadamente rústicas y muy resistentes al frío, se adaptan bien a climas variados, aunque prefieren lugares frescos y necesitan sombra en épocas de calor intenso. Se desarrollan muy bien tanto en libertad como en espacios amplios, secos y ventilados, y toleran bien el encierro si disponen de sitio suficiente. Los gallos pesan entre 3,2 kg y 3,9 kg y las gallinas entre 2,5 kg y 3 kg; su altura oscila entre 40 y 48 cm."
+    },
+    {
+        "id": 30,
+        "raza": "Booted bantam (1año ambas)",
+        "precio": 2000,
+        "stock": 6,
+        "color": "pintas blancas",
+        "imagen": "https://i.postimg.cc/7P2BfTFj/booted-bantam.jpg",
+        "descripcion": "🗒️INFORMACION: una raza enana de tamaño pequeño, cuerpo compacto y erguido, de porte elegante y distinguido, originaria de los Países Bajos, Bélgica y Alemania, reconocida por su cresta sencilla, cabeza proporcionada y patas cortas cubiertas de abundante plumaje que le da su característica apariencia \"calzada\". Son aves tranquilas, dóciles y muy activas, excelentes voladoras y buscadoras de alimento; rústicas pero sensibles a humedad y frío extremo, se adaptan bien a climas templados y necesitan espacios secos, ventilados y protegidos. Toleran bien el encierro si tienen sitio adecuado y suelo blando para cuidar sus plumas. Los gallos pesan entre 0,75 kg y 0,85 kg y las gallinas entre 0,65 kg y 0,75 kg; su altura oscila entre 20 y 25 cm."
+    },
+    {
+        "id": 31,
+        "raza": "Nankin (1 año 3 meses ambas)",
+        "precio": 2200,
+        "stock": 5,
+        "color": "cafes",
+        "imagen": "https://i.postimg.cc/FHBcyTc3/Nankin.jpg",
+        "descripcion": "🗒️INFORMACION: una raza enana antigua, de tamaño muy pequeño, cuerpo compacto y erguido, porte elegante y ágil, originaria del sudeste asiático, reconocida por su cresta que puede ser sencilla o en rosa, cabeza fina y patas cortas, limpias y de longitud media. Son aves tranquilas, dóciles y sociables, muy activas y buenas voladoras; rústicas y resistentes, pero la variedad de cresta sencilla es sensible al frío intenso, se adaptan bien a climas templados y necesitan sitios secos, ventilados y protegidos. Toleran bien el encierro si tienen espacio adecuado y lugares altos para posarse. Los gallos pesan entre 0,65 kg y 0,75 kg y las gallinas entre 0,55 kg y 0,65 kg; su altura oscila entre 18 y 22 cm."
+    },
+    {
+        "id": 32,
+        "raza": "Pekin (1 año ambas)",
+        "precio": 2000,
+        "stock": 6,
+        "color": "blanco con negro",
+        "imagen": "https://i.postimg.cc/FKbrrR9Y/pekin.jpg",
+        "descripcion": "🗒️INFORMACION: raza enana muy pequeña, cuerpo redondo, ancho y profundo, de porte inclinado hacia adelante y apariencia de \"bola de plumas\", originaria de China, reconocida por su cresta sencilla pequeña, cabeza diminuta y patas muy cortas totalmente cubiertas de plumas. Son aves muy tranquilas, dóciles, cariñosas y sociables, poco voladoras y con poca actividad; rústicas pero sensibles a la humedad y barro por su abundante plumaje, se adaptan a climas templados y necesitan sitios secos, limpios y protegidos. Toleran muy bien el encierro y espacios reducidos, ideales para jardines o cría doméstica. Los gallos pesan entre 0,8 kg y 1 kg y las gallinas entre 0,7 kg y 0,9 kg; su altura oscila entre 20 y 28 cm."
+    },
+    {
+        "id": 33,
+        "raza": "Pekin (1 año 4 meses ambas)",
+        "precio": 2000,
+        "stock": 7,
+        "color": "pintas",
+        "imagen": "https://i.postimg.cc/fbM4vvNb/pekin-pintas.jpg",
+        "descripcion": "🗒️INFORMACION: una raza enana muy pequeña, cuerpo redondo, ancho y profundo, de porte inclinado hacia adelante y apariencia de \"bola de plumas\", originaria de China, reconocida por su cresta sencilla pequeña, cabeza diminuta y patas muy cortas totalmente cubiertas de plumas. Son aves muy tranquilas, dóciles, cariñosas y sociables, poco voladoras y con poca actividad; rústicas pero sensibles a la humedad y barro por su abundante plumaje, se adaptan a climas templados y necesitan sitios secos, limpios y protegidos. Toleran muy bien el encierro y espacios reducidos, ideales para jardines o cría doméstica. Los gallos pesan entre 0,8 kg y 1 kg y las gallinas entre 0,7 kg y 0,9 kg; su altura oscila entre 20 y 28 cm."
+    },
+    {
+        "id": 34,
+        "raza": "Serama (1 año ambas)",
+        "precio": 2500,
+        "stock": 4,
+        "color": "cafes",
+        "imagen": "https://i.postimg.cc/BZPqbMQJ/serama.jpg",
+        "descripcion": "🗒️INFORMACIONraza de gallina más pequeña del mundo, de cuerpo compacto, muy erguido y porte orgulloso y elegante, originaria de Malasia, reconocida por su pecho muy alto y prominente, cola levantada casi tocando la cabeza, alas caídas y cabeza pequeña con cresta sencilla. Son aves muy dóciles, amistosas, confiadas y tranquilas, poco voladoras y muy activas; rústicas pero sensibles al frío y la humedad, se adaptan muy bien a climas cálidos y necesitan refugio seco, protegido de corrientes y depredadores. Toleran perfectamente espacios reducidos y son ideales para cría doméstica o exhibición. Los gallos pesan entre 0,35 kg y 0,50 kg y las gallinas entre 0,30 kg y 0,45 kg; su altura oscila entre 12 y 20 cm."
+    },
+    {
+        "id": 35,
+        "raza": "Ayam cemani (1 año ambas)",
+        "precio": 3000,
+        "stock": 5,
+        "color": "negros",
+        "imagen": "https://i.postimg.cc/cCVH1v3Y/negras.png",
+        "descripcion": "🗒️INFORMACION: una raza de tamaño mediano, cuerpo atlético y elegante, porte erguido y esbelto, originaria de la isla de Java, Indonesia, única por su coloración totalmente negra —plumas, piel, pico, cresta, lengua, carne, huesos y órganos internos— debida a una condición genética llamada fibromelanosis. Son aves activas, alerta, tranquilas pero algo tímidas, vuelan bien y son excelentes buscadoras; muy rústicas, toleran tanto calor como frío, pero requieren sitios secos, ventilados y protegidos de humedad excesiva. Se adaptan a libertad o espacios amplios, y toleran el encierro si tienen suficiente recorrido. Los gallos pesan entre 2,0 kg y 2,5 kg y las gallinas entre 1,5 kg y 2,0 kg; su altura oscila entre 35 y 42 cm."
+    },
+    {
+        "id": 36,
+        "raza": "Araucana (1 año 2 meses ambas)",
+        "precio": 2500,
+        "stock": 6,
+        "color": "coloradas",
+        "imagen": "https://i.postimg.cc/43mxcv1Y/Araucana.avif",
+        "descripcion": "🗒️INFORMACION: también llamada Mapuche, es de tamaño mediano, cuerpo compacto y redondeado, sin cola, porte elegante y fuerte, originaria del sur de Chile y Argentina, criada ancestralmente por el pueblo Mapuche. Se distingue por sus típicos mechones de plumas a los lados de la cabeza, cresta pequeña en forma de guisante y patas medianas sin plumas. Es famosa mundialmente porque pone huevos de color azul, turquesa o verde azulado, únicos por naturaleza. Son aves activas, alerta, tranquilas pero con carácter vivo, buenas voladoras y muy rústicas; se adaptan a todo clima, resisten bien frío y calor, pero necesitan sitios secos, ventilados y protegidos de humedad excesiva. Se desarrollan mejor en libertad o espacios amplios, toleran bien el encierro si tienen recorrido suficiente, los gallos pesan entre 2,1 kg y 2,6 kg, las gallinas entre 1,7 kg y 2,1 kg; su altura es de 32 a 38 cm"
+    }
+]

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🐔 LOS POLLONES</title>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body{
+background:#a6824c;
+font-family:Arial;
+}
+
+.card{
+background:rgb(247, 240, 240);
+border-radius:30px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(160, 15, 15, 0.1);
+transition:.2s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+</style>
+</head>
+
+<body>
+
+<header class="bg-gradient-to-r from-yellow-400 via-orange-400 to-red-400 p-6 flex justify-between items-center">
+<div class="flex items-center gap-4">
+
+    <img src="/static/LOGO.jpeg"
+         class="w-34 h-24 rounded-full border-2 border-white shadow-xl object-cover">
+
+</div>
+<div>
+<marquee><h1 class="text-5xl font-black text-white">
+🐔 LOS POLLONES
+</marquee></h1>
+
+<marquee><p class="font-bold text-red-600">
+PAREJAS DE GALLO Y GALLINA SOLAMENTE
+</marquee></p><br>
+
+
+<p class="font-bold text-black">
+📱NUMERO: 633 112 9475<br><br>
+🏙️CIUDAD:Agua Prieta
+</p><br>
+<p class="font-bold text-black">
+🐔RAZAS: Sedosas, Polaca, Cochin, Orloff,<br>
+Houdan, Lanshan, Malina, Menorca, Naine du mans,<br>
+New hampshire, Pavlouskaya, Redcap, Sussex, Welsumer,<br>
+Wyandotte, Booted bantam, Nankin, Serama, Ayam cemani, Araucana.
+</p>
+</div>
+
+<div
+onclick="abrirCarrito()"
+class="bg-white px-5 py-3 rounded-full cursor-pointer shadow-xl font-black text-xl"
+>
+🛒 <span id="contador">0</span>
+</div>
+
+</header>
+
+<!-- BUSCADOR -->
+<div class="max-w-3xl mx-auto mt-10 px-5">
+
+<div class="flex gap-4">
+
+<input
+id="buscador"
+placeholder="🔎 Buscar gallinas..."
+class="border w-full p-4 rounded-2xl text-xl shadow-xl outline-none"
+>
+
+<button
+onclick="buscarProductos()"
+class="bg-yellow-400 px-8 rounded-2xl font-black text-xl shadow-xl"
+>
+Buscar
+</button>
+
+</div>
+</div>
+
+<!-- PRODUCTOS -->
+<div id="contenedor" class="grid md:grid-cols-3 gap-4 p-10"></div>
+
+<!-- CARRITO -->
+<div id="carritoBox" class="hidden fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center z-50">
+
+<div class="bg-white p-6 rounded-3xl w-96 shadow-2xl max-h-[90vh] overflow-auto">
+
+<h2 class="text-3xl font-black text-center mb-5">
+🛒 Carrito
+</h2>
+
+<div id="lista"></div>
+
+<p class="font-black text-2xl text-center mt-5">
+Total: $<span id="total">0</span>
+</p>
+
+<button
+onclick="abrirModal()"
+class="bg-green-600 text-white w-full p-3 rounded-2xl mt-5"
+>
+✅ Finalizar Compra
+</button>
+
+<button
+onclick="cerrarCarrito()"
+class="bg-red-500 text-white w-full p-3 rounded-2xl mt-5"
+>
+Cerrar
+</button>
+
+</div>
+</div>
+
+<!-- MODAL -->
+<div id="modalCompra" class="hidden fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center z-50">
+
+<div class="bg-white p-6 rounded-3xl w-96 shadow-2xl">
+
+<h2 class="text-2xl font-black text-center mb-4">
+📝 Datos de Envío
+</h2>
+
+<form id="formDatos">
+
+<input type="text" id="nombre" placeholder="Nombre" required class="w-full border p-3 rounded-xl mb-3">
+<input type="text" id="apellido" placeholder="Apellido" required class="w-full border p-3 rounded-xl mb-3">
+<input type="tel" id="telefono" placeholder="Teléfono" required class="w-full border p-3 rounded-xl mb-3">
+<input type="email" id="correo" placeholder="Correo" required class="w-full border p-3 rounded-xl mb-3">
+<input type="text" id="direccion" placeholder="Calle" required class="w-full border p-3 rounded-xl mb-3">
+<input type="text" id="ciudad" placeholder="Ciudad" required class="w-full border p-3 rounded-xl mb-3">
+<input type="text" id="colonia" placeholder="Colonia" required class="w-full border p-3 rounded-xl mb-3">
+<input type="text" id="numeroCasa" placeholder="Número" required class="w-full border p-3 rounded-xl mb-4">
+
+<button
+type="submit"
+class="bg-green-600 text-white w-full p-4 rounded-2xl font-black"
+>
+✅ Enviar Pedido
+</button>
+
+<button
+type="button"
+onclick="cerrarModal()"
+class="bg-gray-400 text-white w-full p-3 rounded-2xl mt-2"
+>
+Cancelar
+</button>
+
+</form>
+
+</div>
+</div>
+
+<script>
+
+let carrito = [];
+let inventario = {{ inventario|tojson }};
+
+mostrarProductos(inventario);
+
+function buscarProductos(){
+
+let texto = document.getElementById('buscador').value.toLowerCase();
+
+let resultado = inventario.filter(g =>
+    g.raza.toLowerCase().includes(texto)
+);
+
+mostrarProductos(resultado);
+
+}
+
+function mostrarProductos(datos){
+
+contenedor.innerHTML = "";
+
+if(datos.length == 0){
+
+contenedor.innerHTML = `
+<h2 class="text-4xl font-black text-center col-span-3">
+❌ No se encontraron productos
+</h2>
+`;
+
+return;
+
+}
+
+datos.forEach((g,index)=>{
+
+contenedor.innerHTML += `
+
+<div class="card">
+
+<img
+src="${g.imagen}"
+class="w-full h-96 object-cover"
+>
+
+<div class="p-6">
+
+<h2 class="text-3xl font-black">
+🐔 ${g.raza}
+</h2>
+
+<p class="mt-3">
+${g.descripcion}
+</p>
+
+<p class="text-green-600 font-black text-2xl mt-3">
+💲 $${g.precio}
+</p>
+
+<p class="text-red-600 font-black">
+📦 Stock: ${g.stock}
+</p>
+
+<p class="mt-3 font-bold">
+🎨 Color: ${g.color}
+</p>
+
+<input
+id="cantidad-${index}"
+type="number"
+value="1"
+min="1"
+class="border w-full p-3 rounded-xl mt-5"
+>
+
+<button
+onclick="comprarAhora(${index})"
+class="bg-green-600 text-white w-full p-4 rounded-2xl mt-2 font-black"
+>
+💳 Comprar Ahora
+</button>
+
+<button
+onclick="agregarCarrito(${index})"
+class="bg-blue-500 text-white w-full p-4 rounded-2xl mt-4 font-black"
+>
+🛒 Agregar al carrito
+</button>
+
+</div>
+</div>
+`;
+
+});
+
+}
+
+function agregarCarrito(index){
+
+let cantidad = parseInt(
+    document.getElementById(`cantidad-${index}`).value
+);
+
+let g = inventario[index];
+
+if(cantidad > g.stock){
+
+alert('No hay suficiente stock');
+return;
+
+}
+
+g.stock -= cantidad;
+
+carrito.push({
+
+id:g.id,
+nombre:g.raza,
+precio:g.precio,
+cantidad:cantidad,
+color:g.color
+
+});
+
+contador.innerText = carrito.length;
+
+mostrarProductos(inventario);
+
+alert('Producto agregado ✅');
+
+}
+
+function comprarAhora(index){
+
+agregarCarrito(index);
+abrirCarrito();
+abrirModal();
+
+}
+
+function abrirCarrito(){
+
+lista.innerHTML = '';
+
+let totalPagar = 0;
+
+carrito.forEach((i,index)=>{
+
+let subtotal = i.precio * i.cantidad;
+
+totalPagar += subtotal;
+
+lista.innerHTML += `
+
+<div class="bg-gray-100 p-3 rounded-2xl mt-3">
+
+<p class="font-black">
+${i.nombre}
+</p>
+
+<p>
+Cantidad: ${i.cantidad}
+</p>
+
+<p>
+Subtotal: $${subtotal}
+</p>
+
+<button
+onclick="eliminarProducto(${index})"
+class="bg-red-500 text-white px-3 py-1 rounded-xl mt-2"
+>
+Eliminar
+</button>
+
+</div>
+`;
+
+});
+
+total.innerText = totalPagar;
+
+carritoBox.classList.remove('hidden');
+
+}
+
+function eliminarProducto(index){
+
+let producto = carrito[index];
+
+let prod = inventario.find(
+    p => p.id === producto.id
+);
+
+if(prod){
+prod.stock += producto.cantidad;
+}
+
+carrito.splice(index,1);
+
+contador.innerText = carrito.length;
+
+mostrarProductos(inventario);
+
+abrirCarrito();
+
+}
+
+function cerrarCarrito(){
+carritoBox.classList.add('hidden');
+}
+
+const modal = document.getElementById('modalCompra');
+
+function abrirModal(){
+modal.classList.remove('hidden');
+}
+
+function cerrarModal(){
+modal.classList.add('hidden');
+}
+
+document.getElementById('formDatos').addEventListener('submit', async function(e){
+
+    e.preventDefault();
+
+    const pedido = {
+
+        nombre: document.getElementById('nombre').value,
+        apellido: document.getElementById('apellido').value,
+        telefono: document.getElementById('telefono').value,
+        correo: document.getElementById('correo').value,
+        direccion: document.getElementById('direccion').value,
+        ciudad: document.getElementById('ciudad').value,
+        colonia: document.getElementById('colonia').value,
+        numeroCasa: document.getElementById('numeroCasa').value,
+        fecha: new Date().toLocaleString(),
+        productos: carrito
+
+    };
+
+    await fetch('/guardar-pedido', {
+
+        method:'POST',
+
+        headers:{
+            'Content-Type':'application/json'
+        },
+
+        body:JSON.stringify(pedido)
+
+    });
+
+    for(const item of carrito){
+
+        let producto = inventario.find(
+            p => p.id === item.id
+        );
+
+        await fetch('/actualizar-stock', {
+
+            method:'POST',
+
+            headers:{
+                'Content-Type':'application/json'
+            },
+
+            body:JSON.stringify({
+
+                id:item.id,
+                nuevoStock:producto.stock
+
+            })
+
+        });
+
+    }
+
+    alert('✅ Pedido realizado correctamente');
+
+    carrito = [];
+
+    contador.innerText = 0;
+
+    cerrarCarrito();
+    cerrarModal();
+
+    this.reset();
+
+    location.reload();
+
+});
+
+</script>
+
+<header class="bg-gradient-to-r from-black p-6 flex justify-center items-center">
+  <h1 class="text-2xl font-black text-white text-center">
+    LOS POLLONES LES AGRADESEMOS POR SU TOMARSE EL TIEMPO DE VISITARNOS, ESPERAMOS QUE ENCUENTREN LO QUE BUSCAN
+  </h1>
+</header>
+</body>
+</html>
